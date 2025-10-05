@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário! 🎂</title>
+    <link rel="shortcut icon" href="img/kuromiparabens-removebg-preview.png" type="image/x-icon">k
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <section id="password-screen" class="password-screen active">
+        <div class="password-container">
+            <div class="password-content">
+                <div class="kuromi-icon">
+                    <img src="img/kuromi.jpg" alt="Kuromi">
+                </div>
+                <h1 class="password-title">Entre com a senha</h1>
+                <p class="password-subtitle">Digite a senha para acessar </p>
+                <form id="password-form" class="password-form">
+                    <input type="password" id="password-input" class="password-input" placeholder="Digite a senha..."
+                        autocomplete="off">
+                    <button type="submit" class="password-button">
+                        Entrar
+                        <span class="arrow">→</span>
+                    </button>
+                </form>
+                <p id="error-message" class="error-message"></p>
+            </div>
+        </div>
+        <div class="decoration decoration-1"></div>
+        <div class="decoration decoration-2"></div>
+    </section>
+    <main id="main-content" class="main-content">
+        <section id="kuromi" class="section section-kuromi">
+            <div class="container">
+                <div class="content-wrapper">
+                    <div class="kuromi-image">
+                        <img src="img/kuromi2-removebg-preview.png" alt="Kuromi">
+                    </div>
+                    <h1 class="title">Bem-vinda!</h1>
+                    <p class="subtitle">Foi feito com muito carinho</p>
+                </div>
+            </div>
+            <div class="decoration decoration-3"></div>
+            <div class="decoration decoration-4"></div>
+        </section>
+        <section id="parabens" class="section section-parabens">
+            <div class="container">
+                <div class="parabens-layout">
+                    <div class="kuromi-side">
+                        <img src="img/kuromiparabens-removebg-preview.png" alt="Kuromi">
+                    </div>
+                    <div class="button-side">
+                        <h2 class="section-title">Feliz Aniversário</h2>
+                        <p class="section-subtitle">Clique no botão para ver sua mensagem especial</p>
+                        <button id="open-modal-btn" class="celebration-button">
+                            Ver Parabéns
+                            <span class="sparkle">✨</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="decoration decoration-5"></div>
+        </section>
+        <section id="fotos" class="section section-fotos">
+            <div class="container">
+                <h2 class="section-title">Nossas Memórias</h2>
+                <p class="section-subtitle">Deslize para ver alguns momentinhos especiais</p>
+                <div class="carousel-container">
+                    <div class="photo-carousel">
+                        <div class="photo-item">
+                            <img src="img/foto1.jpg" alt="Foto 1">
+                        </div>
+                        <div class="photo-item">
+                            <img src="img/foto2.jpg" alt="foto 2">
+                        </div>
+                        <div class="photo-item">
+                            <img src="img/foto4.jpg" alt="Foto 3">
+                        </div>
+                        <div class="photo-item">
+                            <img src="img/foto5.jpg" alt="Foto 4">
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <button id="close-modal-btn" class="close-button">×</button>
+            <h2 class="modal-title">Parabéns Isa! 🎉</h2>
+            <div class="modal-message">
+                <p>Oi Isoca!</p>
+                <p>Sei que tá bem atrasado, mas com essa correria e meu TDAH não ajudou muito, em fim... Queria começar
+                    te agradecendo por tudo que fez por mim, você foi um presente de Deus na minha vida, acho lindo que
+                    mesmo com tão pouco tempo tivemos uma conexão incrivel e hoje vc faz parte da minha familia, uma
+                    irmã, melhor amiga...
+                    Só estudamos 1 ano juntas e isso bastou para formar uma grande amizade, muitas pessoas que estudam
+                    somente 1 ano, logo já esquece ou se afasta mas nós fomos diferentes, mesmo com tantas coisas nossa
+                    relação permaneceu igual! Você é uma menina incrivel que tem um futuro brilhante pela frente, oro a
+                    Deus todos os dias por você, para que vc possa conquistar o melhor que Deus pode lhe oferecer, que
+                    essa faze dos 16, seja repleta de conquistas e emoções, nunca vou esquecer do nosso abraço ali foi
+                    tudo pra mim, onde vi o quão importante você é pra mim e como quero te levar pra vida. Nunca perca
+                    seu jeitinho maluco tá, to aqui para o que precisar!</p>
+                <p class="signature">A Lau te ama chatice❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
